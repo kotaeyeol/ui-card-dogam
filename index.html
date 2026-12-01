@@ -587,14 +587,29 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 .bfh{height:30px;border-radius:10px;background:linear-gradient(135deg,#a78bfa,#f472b6);color:#fff;font-weight:800;font-size:12px;display:grid;place-items:center;box-shadow:0 6px 14px #f472b655;flex:none}
 .bfb{background:#fff;border-radius:10px;box-shadow:0 4px 12px #a78bfa33;padding:7px 9px;display:flex;flex-direction:column;gap:5px;flex:none}.bfb b{font-size:11px;color:#7c3aed}
 @keyframes bfs{0%,12%{transform:none}88%,100%{transform:translateY(-150px)}}
-.dlg.bigv{width:min(1240px,100%);height:min(720px,calc(100dvh - 32px));display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:26px;padding:24px}
-.bg-l{display:flex;min-height:0}.bst{flex:1}
-.bg-r{display:flex;flex-direction:column;min-height:0;padding-top:4px}
-.bmeta{display:flex;gap:8px;align-items:center;font-size:13px}
-.bmeta .no{font-weight:800;color:var(--a);background:color-mix(in srgb,var(--a) 11%,#fff);padding:3px 10px;border-radius:8px}.gch{color:var(--mut)}
-.bg-r h2{margin:10px 50px 2px 0;font-size:34px;line-height:1.1;letter-spacing:-.6px}.bg-r h2 small{font-size:15px;color:var(--mut);font-weight:500;letter-spacing:0}
-.bds{margin:6px 0 14px;font-size:16px;color:var(--mut)}
-.bpt{flex:1;min-height:0;overflow:auto;font-size:18px;line-height:1.75;padding:16px 18px;border-radius:14px;background:color-mix(in srgb,var(--a) 6%,#fff);border:1px solid color-mix(in srgb,var(--a) 22%,#fff)}
+.dlg.bigv{width:min(1180px,100%);max-height:none;display:grid;grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:44px;align-items:center;background:transparent;box-shadow:none;padding:0;overflow:visible}
+.bvL{display:flex;flex-direction:column;align-items:center;gap:20px;perspective:1300px}
+.bvC{width:100%;height:min(540px,calc(100dvh - 140px));transform-style:preserve-3d;animation:bvt 8s ease-in-out infinite}
+@keyframes bvt{0%,100%{transform:rotateY(-15deg) rotateX(6deg) rotateZ(-1deg)}25%{transform:rotateY(-5deg) rotateX(-5deg) rotateZ(1deg)}50%{transform:rotateY(12deg) rotateX(2deg) rotateZ(1.5deg)}75%{transform:rotateY(3deg) rotateX(9deg) rotateZ(-.5deg)}}
+.bvCard{position:relative;height:100%;background:#fff;border-radius:26px;padding:18px;display:flex;flex-direction:column;box-shadow:0 50px 90px -34px #0f172a99,0 0 0 1px #ffffffcc;overflow:hidden}
+.bvCard:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff70 50%,transparent 65%);background-size:250% 100%;animation:bvs 8s ease-in-out infinite;mix-blend-mode:soft-light}
+@keyframes bvs{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+.bvCard .meta{font-size:13px;height:24px;margin-bottom:10px}.bvCard .meta .no{font-size:13px;padding:3px 10px}
+.bvCard .gch2{font-weight:700;color:var(--a)}
+.bvCard .bst{flex:1;min-height:0;border-radius:18px}
+.bvN{display:flex;align-items:baseline;gap:8px;margin-top:16px}.bvN b{font-size:30px;letter-spacing:-.6px;line-height:1.1}.bvN small{font-size:14px;color:var(--mut)}
+.bvD{margin:6px 0 2px;font-size:16px;color:var(--mut)}
+.bvAdd{height:46px;padding:0 20px;border-radius:23px;border:1px solid #ffffffcc;background:#ffffffe0;backdrop-filter:blur(8px);font-weight:700;font-size:14.5px;cursor:pointer;box-shadow:0 8px 20px #0f172a26;transition:transform .2s}
+.bvAdd:hover{transform:translateY(-2px)}.bvAdd kbd{margin-left:8px;font-size:11px;padding:2px 6px}
+.bvR{position:relative;background:#fff;border-radius:28px;padding:30px 32px 24px;box-shadow:0 40px 100px -20px #0f172a66;display:flex;flex-direction:column;max-height:calc(100dvh - 40px);overflow:auto}
+.bvR .xx{right:18px;top:18px;width:46px;height:46px;border-radius:50%}
+.bchip{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:20px;background:color-mix(in srgb,var(--a) 11%,#fff);color:var(--a);font-weight:800;font-size:14px}
+.bchip i{width:9px;height:9px;border-radius:50%;background:var(--a)}
+.bvR h2{margin:16px 60px 2px 0;font-size:42px;line-height:1.05;letter-spacing:-1px}
+.ben{font:500 14px/1.4 ui-monospace,Menlo,monospace;color:var(--mut)}
+.bds{margin:12px 0 18px;font-size:17px;color:#374151}
+.blab{font-size:13.5px;font-weight:700;color:var(--mut);margin-bottom:8px}
+.bpt{min-height:150px;max-height:34vh;overflow:auto;font-size:17px;line-height:1.75;padding:16px 18px;border-radius:16px;background:color-mix(in srgb,var(--a) 6%,#fff);border:1px solid color-mix(in srgb,var(--a) 22%,#fff)}
 .bpt b{background:var(--a);color:#fff;padding:0 5px;border-radius:5px}.bpt .cx{border-bottom:2px dashed color-mix(in srgb,var(--a) 45%,#fff)}.bpt .cx.u{background:#fde68a80}
 .bac{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .bac button{height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14.5px;cursor:pointer}
@@ -630,7 +645,7 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 .qac .qcp{min-width:150px;justify-content:center;background:color-mix(in srgb,var(--c) 11%,#fff);border-color:color-mix(in srgb,var(--c) 30%,#fff);color:color-mix(in srgb,var(--c) 75%,#000)}
 .qac .qcp:hover{background:var(--c);color:#fff;border-color:var(--c)}.qac .qed:hover{border-color:var(--c);color:var(--c)}
 .qrn{font-size:12.5px;color:var(--mut);margin:8px 0 0}
-@media (max-width:820px){.ba,.tpw{grid-template-columns:1fr}.dlg.bigv{grid-template-columns:1fr;height:auto;grid-template-rows:240px auto}.bg-r h2{font-size:26px}.bpt{font-size:16px;max-height:40vh;flex:none}.dlg{padding:18px}}
+@media (max-width:820px){.ba,.tpw{grid-template-columns:1fr}.dlg.bigv{grid-template-columns:1fr;gap:16px;align-items:stretch}.bvC{height:330px;animation-duration:10s}.bvR{max-height:none;padding:22px}.bvR h2{font-size:30px}.bpt{font-size:16px;max-height:40vh}.dlg{padding:18px}}
 .spw{position:absolute;left:20px;top:9px;width:200px;height:112px;border-radius:12px;background:#0f172a;padding:8px;overflow:hidden}
 .spw:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70px circle at calc(var(--x,50%) + 8px) calc(var(--y,50%) + 8px),#ffffff26,transparent 70%)}
 .spg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:5px;height:100%}
@@ -1286,16 +1301,20 @@ function toggleTray(i){const k=tray.indexOf(i);if(k<0)tray.push(i);else tray.spl
 const HID=i=>"ui-"+E[i][0];
 function setHash(i){try{history.replaceState(null,"","#"+HID(i))}catch(_){try{location.hash=HID(i)}catch(_){}}}
 function clearHash(){if(!location.hash)return;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
-function bigHTML(i){const e=E[i],n=curList.indexOf(i),tot=curList.length,got=tray.includes(i);
- return`<div class="bg-l"><div class="stage bst"><div class="dm" data-d="${e[0]}"></div></div></div>
-<div class="bg-r"><div class="bmeta"><span class="no">${String(NO[i]).padStart(3,"0")}</span><span class="gch">${G[e[1]][0]}</span></div>
-<h2>${e[2]} <small>${e[3]}</small></h2><p class="bds">${e[4]}</p><div class="bpt">${html(e)}</div>
-<div class="bac"><button class="bcp" type="button">프롬프트 복사<kbd>C</kbd></button><button class="badd" type="button">${addLbl(got)}</button><button class="blk" type="button">링크 복사</button></div>
+function bigHTML(i){const e=E[i],n=curList.indexOf(i),tot=curList.length,got=tray.includes(i),no=String(NO[i]).padStart(3,"0");
+ return`<div class="bvL"><div class="bvC"><div class="bvCard"><div class="meta"><span class="no">${no}</span><span class="gch2">${G[e[1]][0]}</span></div><div class="stage bst"><div class="dm" data-d="${e[0]}"></div></div><div class="bvN"><b>${e[2]}</b><small>${e[3]}</small></div><p class="bvD">${e[4]}</p></div></div><button class="badd bvAdd" type="button">${addLbl(got)}</button></div>
+<div class="bvR"><span class="bchip"><i></i>${G[e[1]][0]} · ${G[e[1]][1]}</span><h2>${e[2]}</h2><span class="ben">${e[3]} · No.${no}</span><p class="bds">${e[4]}</p>
+<div class="blab">AI에 이렇게 말해 보세요</div><div class="bpt">${html(e)}</div>
+<div class="bac"><button class="bcp" type="button">프롬프트 복사<kbd>C</kbd></button><button class="blk" type="button">링크 복사</button></div>
 <div class="bnav"><button class="bpv" type="button"${n<=0?" disabled":""}>‹ 이전</button><span>${n+1} / ${tot} · ← → 로 넘기기</span><button class="bnx" type="button"${n>=tot-1?" disabled":""}>다음 ›</button></div></div>`}
-function openBig(i,from){if(curList.indexOf(i)<0)curList=[i];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);openOv("big",bigHTML(i),from,"bigv");setHash(i)}
-function stepBig(d){const n=curList.indexOf(OV.i)+d;if(n<0||n>=curList.length)return;const i=curList[n];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);setDlg(bigHTML(i),"bigv");setHash(i);
+const bigFix=()=>{const x=$(dlg,".xx"),r=$(dlg,".bvR");if(x&&r)r.prepend(x)};
+function openBig(i,from){if(curList.indexOf(i)<0)curList=[i];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);openOv("big",bigHTML(i),null,"bigv");bigFix();setHash(i);
+ dlg.getAnimations&&dlg.getAnimations().forEach(a=>a.cancel());const c=$(dlg,".bvC"),r=$(dlg,".bvR");if(!dlg.animate)return;
+ if(from&&c){const a=from.getBoundingClientRect(),b=c.getBoundingClientRect();$(dlg,".bvL").animate([{opacity:.4,transform:`translate(${a.left+a.width/2-(b.left+b.width/2)}px,${a.top+a.height/2-(b.top+b.height/2)}px) scale(${Math.max(a.width/b.width,.2)})`},{opacity:1,transform:"none"}],{duration:620,easing:"cubic-bezier(.2,.85,.25,1)"})}
+ r&&r.animate([{opacity:0,transform:"translateX(50px)"},{opacity:1,transform:"none"}],{duration:520,delay:90,easing:"cubic-bezier(.2,.85,.25,1)",fill:"backwards"})}
+function stepBig(d){const n=curList.indexOf(OV.i)+d;if(n<0||n>=curList.length)return;const i=curList[n];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);setDlg(bigHTML(i),"bigv");bigFix();setHash(i);
  const c=grid.querySelector(`.card[data-i="${i}"]`);if(c)lastFocus=c;const xb=$(dlg,".xx");xb&&xb.focus({preventScroll:true});
- dlg.animate&&dlg.animate([{opacity:.3,transform:`translateX(${d*50}px) rotateY(${-d*14}deg)`},{opacity:1,transform:"none"}],{duration:420,easing:"cubic-bezier(.2,.85,.25,1)"})}
+ if(dlg.animate){$(dlg,".bvL").animate([{opacity:0,transform:`translateX(${d*80}px) rotateY(${-d*30}deg)`},{opacity:1,transform:"none"}],{duration:480,easing:"cubic-bezier(.2,.85,.25,1)"});$(dlg,".bvR").animate([{opacity:.2,transform:`translateX(${d*24}px)`},{opacity:1,transform:"none"}],{duration:380,easing:"cubic-bezier(.2,.85,.25,1)"})}}
 function fromHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("ui-"))return;const i=E.findIndex(e=>"ui-"+e[0]==h);if(i<0)return;if(OV.on&&OV.kind=="big"&&OV.i==i)return;
  if(qEl.value){qEl.value="";setFld()}if(E[i][1]!=cur){cur=E[i][1];render()}const c=grid.querySelector(`.card[data-i="${i}"]`);setTimeout(()=>openBig(i,c),c?450:0)}
 addEventListener("hashchange",fromHash);
