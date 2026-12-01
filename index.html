@@ -3,7 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UI 이름 카드 100</title>
+<title>UI 이름 카드 110</title>
+<meta name="description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
+<meta name="theme-color" content="#2563eb">
+<link rel="canonical" href="https://kotaeyeol.github.io/ui-cards100/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='14' width='26' height='36' rx='6' fill='%237c3aed' transform='rotate(-14 21 32)'/%3E%3Crect x='19' y='12' width='26' height='36' rx='6' fill='%23db2777' transform='rotate(-2 32 30)'/%3E%3Crect x='30' y='12' width='26' height='36' rx='6' fill='%232563eb' transform='rotate(10 43 30)'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="공학하는 기술쌤">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://kotaeyeol.github.io/ui-cards100/">
+<meta property="og:title" content="UI 이름 카드 110 · 이름으로 말하면 AI가 알아들어요">
+<meta property="og:description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
+<meta property="og:image" content="https://kotaeyeol.github.io/ui-cards100/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="UI 이름 카드 110 — 움직이는 데모와 바로 쓰는 프롬프트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UI 이름 카드 110">
+<meta name="twitter:description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
+<meta name="twitter:image" content="https://kotaeyeol.github.io/ui-cards100/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
@@ -87,7 +105,11 @@ main.bwd .card{animation-name:dealb}
 .ac{display:flex;gap:6px;margin-top:8px}
 .ac button{height:36px;border:0;border-radius:10px;font-weight:700;font-size:13px;cursor:pointer;transition:transform .15s,background .2s}
 .ac button:active{transform:scale(.95)}
-.cpy{flex:1;background:#fff;color:var(--a)}.cpy:hover{background:#f3f6ff}
+.cpy{flex:1;background:#fff;color:var(--a)}
+.ac button kbd{font:700 10px/1 "IBM Plex Sans KR",system-ui;margin-left:6px;padding:2px 5px;border-radius:5px;border:0;vertical-align:1px}
+.cpy kbd{background:color-mix(in srgb,var(--a) 13%,#fff);color:var(--a)}
+.add kbd{background:#ffffff33;color:#fff}.card.got .add kbd{background:#ffffff26}
+.bac .badd kbd{margin-left:6px;background:color-mix(in srgb,var(--a) 12%,#fff);border-color:transparent;color:var(--a)}.cpy:hover{background:#f3f6ff}
 .add{padding:0 11px;background:#ffffff26;color:#fff;box-shadow:inset 0 0 0 1px #ffffff66}
 .add:hover{background:#ffffff40}
 .card.got .add{background:#161a26;box-shadow:none}
@@ -609,6 +631,40 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 .qac .qcp:hover{background:var(--c);color:#fff;border-color:var(--c)}.qac .qed:hover{border-color:var(--c);color:var(--c)}
 .qrn{font-size:12.5px;color:var(--mut);margin:8px 0 0}
 @media (max-width:820px){.ba,.tpw{grid-template-columns:1fr}.dlg.bigv{grid-template-columns:1fr;height:auto;grid-template-rows:240px auto}.bg-r h2{font-size:26px}.bpt{font-size:16px;max-height:40vh;flex:none}.dlg{padding:18px}}
+.spw{position:absolute;left:20px;top:9px;width:200px;height:112px;border-radius:12px;background:#0f172a;padding:8px;overflow:hidden}
+.spw:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(70px circle at calc(var(--x,50%) + 8px) calc(var(--y,50%) + 8px),#ffffff26,transparent 70%)}
+.spg{position:relative;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:5px;height:100%}
+.spg:before{content:"";position:absolute;inset:-2px;border-radius:9px;background:radial-gradient(80px circle at var(--x,50%) var(--y,50%),var(--a),transparent 72%)}
+.spg i{position:relative;border-radius:8px;background:#141c30}
+.gls{background:#eef1f8}.gls i{position:absolute;border-radius:50%}
+.gb1{width:70px;height:70px;background:#f472b6;left:18px;top:8px;animation:gbm 4s ease-in-out infinite alternate}
+.gb2{width:62px;height:62px;background:#60a5fa;left:112px;top:40px;animation:gbm 5s ease-in-out infinite alternate-reverse}
+.gb3{width:50px;height:50px;background:#fbbf24;left:70px;top:58px;animation:gbm 3.5s ease-in-out infinite alternate}
+@keyframes gbm{to{transform:translate(28px,-16px)}}
+.gpn{position:absolute;left:30px;top:27px;width:140px;height:58px;border-radius:12px;background:#ffffff59;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid #ffffffb3;box-shadow:0 8px 20px #0000001a;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.gpn b{font-size:13px}.gpn small{font-size:10.5px;color:#334}
+.gw2{padding:10px 26px;border-radius:14px;background:var(--a);color:#fff;font-weight:800;font-size:14px;animation:glw 2s ease-in-out infinite}
+@keyframes glw{0%,100%{box-shadow:0 0 0 0 var(--as),0 0 10px var(--as)}50%{box-shadow:0 0 0 9px transparent,0 0 32px 8px var(--am)}}
+.agr{left:20px;top:9px;width:200px;height:112px;border:0;background:linear-gradient(120deg,var(--a),#ec4899,#f59e0b,#22c55e,var(--a));background-size:300% 300%;animation:agr 6s ease infinite;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#fff;text-shadow:0 1px 6px #0003}
+.agr b{font-size:15px}.agr small{font-size:10.5px;opacity:.9}
+@keyframes agr{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.gbd{position:absolute;left:40px;top:25px;width:160px;height:80px;border-radius:14px;overflow:hidden}
+.gbd>i{position:absolute;width:220px;height:220px;left:-30px;top:-70px;background:conic-gradient(from 0deg,transparent 0 55%,var(--a) 72%,#f472b6 86%,transparent 100%);animation:spin 3s linear infinite}
+.gbi{position:absolute;inset:2.5px;border-radius:12px;background:#fff;display:flex;flex-direction:column;justify-content:center;padding:0 14px;gap:3px}.gbi b{font-size:13px}.gbi small{font-size:10.5px;color:#667}
+.shm2{position:relative;overflow:hidden;padding:11px 28px;border-radius:12px;background:var(--a);color:#fff;font-weight:800;font-size:14px}
+.shm2:after{content:"";position:absolute;top:0;bottom:0;width:40px;left:-60px;background:linear-gradient(100deg,transparent,#ffffffb3,transparent);transform:skewX(-20deg);animation:shs 2.4s ease-in-out infinite}
+@keyframes shs{0%,40%{left:-60px}80%,100%{left:120%}}
+.elv{display:flex;gap:12px}.elv i{width:40px;height:40px;border-radius:10px;background:#fff;display:grid;place-items:center;font-style:normal;font-weight:800;color:#99a;font-size:12px}
+.elv i:nth-child(1){box-shadow:0 0 0 1px #e3e6ec}.elv i:nth-child(2){box-shadow:0 1px 3px #0000001f}.elv i:nth-child(3){box-shadow:0 6px 12px #00000024;transform:translateY(-2px)}.elv i:nth-child(4){box-shadow:0 16px 28px #00000030;transform:translateY(-6px)}
+.elv i.on{color:var(--a);outline:2px solid var(--a)}.elt{font-size:10.5px;color:#778}
+.mqh{position:absolute;left:0;top:0;bottom:0;width:44px;background:var(--a);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;z-index:1}
+.mqw{position:absolute;left:44px;right:0;top:0;bottom:0;overflow:hidden;display:flex;align-items:center;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.mqt{white-space:nowrap;font-size:12px;font-weight:600;animation:mq 10s linear infinite;padding-left:8px}@keyframes mq{to{transform:translateX(-50%)}}
+.blb{position:absolute;left:75px;top:20px;width:90px;height:90px;background:linear-gradient(135deg,var(--a),#f472b6);opacity:.85;animation:blb 6s ease-in-out infinite;box-shadow:0 14px 30px var(--as)}
+@keyframes blb{0%,100%{border-radius:42% 58% 63% 37%/45% 40% 60% 55%;transform:rotate(0)}33%{border-radius:63% 37% 41% 59%/58% 62% 38% 42%}66%{border-radius:37% 63% 52% 48%/38% 52% 48% 62%;transform:rotate(120deg)}}
+.blt{position:relative;font-size:15px;font-weight:800;color:#1f2433;background:#ffffffcc;padding:3px 10px;border-radius:8px}
+.gtx{font-size:25px;font-weight:900;background:linear-gradient(90deg,var(--a),#ec4899,#f59e0b,var(--a));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gtx 3s linear infinite}
+@keyframes gtx{to{background-position:200% center}}
 </style>
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.5.2/qrcode.min.js"></script>
 </head>
@@ -616,7 +672,7 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 <header class="top">
   <div class="brand">
     <div class="logo" aria-hidden="true"><div class="lgs"><i></i><i></i><i></i></div></div>
-    <div><h1>UI 이름 카드 100</h1><p>공학하는 기술쌤</p></div>
+    <div><h1>UI 이름 카드 110</h1><p>공학하는 기술쌤</p></div>
   </div>
   <div class="tools">
     <label class="fld2" id="sf"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="q" type="text" placeholder="카드 찾기 (예: 모달)" autocomplete="off" aria-label="카드 찾기"><button class="x" id="qx" type="button" aria-label="검색 지우기">✕</button></label>
@@ -631,7 +687,7 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 <footer>
   <span class="gd" id="gd"></span>
   <div class="tray z" id="tray"><span>담은 프롬프트<em id="tn">0</em></span><button class="go" id="tgo">미리 보고 복사</button><button id="tclr">비우기</button></div>
-  <span class="keys">방향키 이동 · Space 뒤집기 · Enter 크게 · C 복사 · / 찾기</span>
+  <span class="keys">방향키 이동 · Space 뒤집기 · Enter 크게 · C 복사 · F 담기 · / 찾기</span>
 </footer>
 <canvas id="bg" aria-hidden="true"></canvas>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
@@ -648,13 +704,14 @@ const G=[
  ["안내·상태","Feedback","‘멈춘 건지 도는 건지’ 지금 상태를 알려 줘요.","#0284c7"],
  ["정보 보여 주기","Data","여러 정보를 보기 좋게 늘어놓는 방법이에요.","#c026d3"],
  ["움직임·3D","Motion","눈길을 끌고 손맛을 주는 움직임과 입체 효과예요.","#e11d48"],
- ["숫자·그래프","Charts","숫자를 한눈에 읽히게 바꿔 줘요.","#b45309"]
+ ["숫자·그래프","Charts","숫자를 한눈에 읽히게 바꿔 줘요.","#b45309"],
+ ["빛과 질감","Visual FX","","#4f46e5"]
 ];
 const SM="나는 지금 스마트팜 온실 시뮬레이터를 만들고 있어.",GAL="나는 지금 학생 작품 전시 웹페이지를 만들고 있어.",LIB="나는 지금 기술 수업 자료실 웹사이트를 만들고 있어.",UNIT="나는 지금 단원별 수업자료 모음 웹페이지를 만들고 있어.",ENG="나는 지금 자동차 엔진 원리 시뮬레이터를 만들고 있어.",MOB="나는 지금 학생용 실습 도우미 모바일 웹앱을 만들고 있어.",GB="나는 지금 기술 골든벨 퀴즈 웹앱을 만들고 있어.",PRJ="나는 지금 정투상 학습 게임을 만들고 있어.";
 // [demo id, group, 이름, 영어, 앞면 설명, 맥락, 요청]
 const E=[
 ["input",0,"입력창","Input","한 줄 글자를 넣는 칸","나는 지금 고1 기술 수업 ‘나의 발명 아이디어 노트’ 웹앱을 만들고 있어.","맨 위에 학번과 이름을 넣는 **입력창** 두 개를 만들어줘. 칸 안에 ‘예: 10101’ 같은 흐린 안내 글(placeholder)을 넣고, 칸을 누르면 테두리 색이 진해지게 해줘. 학번 칸에는 숫자 5자리만 들어가게 막아줘."],
-["dropdown",0,"드롭다운","Dropdown","눌러서 펼친 목록 중 하나 고르기","나는 지금 메이커 수업 모둠 활동 기록 웹앱을 만들고 있어.","학생이 자기 모둠을 고르는 **드롭다운**을 만들어줘. 누르면 1모둠부터 8모둠까지 목록이 아래로 펼쳐지고, 하나를 고르면 목록이 닫히면서 고른 모둠이 칸에 보이게 해줘. 아무것도 고르지 않고 제출하면 ‘모둠을 골라 주세요’라고 알려줘."],
+["dropdown",0,"드롭다운","Dropdown","눌러서 펼친 목록 중 하나 고르기","나는 지금 단원별 수업자료 모음 웹페이지를 만들고 있어.","자료를 볼 단원을 고르는 **드롭다운**을 만들어줘. 누르면 제조·건설·수송·정보통신 목록이 아래로 펼쳐지고, 하나를 고르면 목록이 닫히면서 고른 단원이 칸에 보이게 해줘. 고르지 않고 검색하면 ‘단원을 골라 주세요’라고 알려줘."],
 ["check",0,"체크박스","Checkbox","여러 개를 동시에 체크","나는 지금 목공 실습 전 안전 점검 웹페이지를 만들고 있어.","보안경 착용, 장갑 착용, 긴 머리 묶기, 공구 상태 확인 네 가지를 **체크박스**로 만들어줘. 여러 개를 동시에 체크할 수 있고, 네 개를 모두 체크해야 ‘실습 시작’ 버튼이 눌리게 해줘."],
 ["radio",0,"라디오 버튼","Radio Button","여러 보기 중 딱 하나만","나는 지금 3D 프린팅 방식 비교 퀴즈를 만들고 있어.","‘이 출력물은 어떤 방식으로 만들었을까?’ 문제 아래에 FDM, SLA, SLS 보기를 **라디오 버튼**으로 넣어줘. 하나만 고를 수 있게 하고, 고른 보기는 줄 전체에 옅은 색을 칠해서 잘 보이게 해줘."],
 ["search",0,"검색창","Search Bar","치는 대로 목록을 걸러 주는 칸","나는 지금 기술 용어 사전 웹페이지를 만들고 있어.","용어 목록 위에 돋보기 아이콘이 있는 둥근 **검색창**을 넣어줘. 글자를 칠 때마다 아래 목록이 바로 걸러져서 그 글자가 들어간 용어만 보이게 하고, 찾은 글자는 노란 형광펜처럼 표시해줘. 결과가 없으면 ‘찾는 용어가 없어요’라고 보여줘."],
@@ -705,15 +762,15 @@ const E=[
 ["drag",8,"드래그 앤 드롭","Drag and Drop","끌어서 원하는 자리에 놓기","나는 지금 물류 공정 순서 맞추기 게임을 만들고 있어.","입고·보관·피킹·포장·출고 카드를 섞어 놓고, 학생이 **드래그 앤 드롭**으로 빈칸에 순서대로 끼워 넣게 해줘. 끄는 동안 카드가 살짝 커지며 그림자가 생기고, 맞는 자리에 놓으면 초록색으로 딱 붙게 해줘. 태블릿 터치로도 되게 해줘."],
 ["hover",8,"호버 효과","Hover Effect","마우스를 올리면 반응",LIB,"자료 카드에 **호버 효과**를 넣어줘. 마우스를 올리면 카드가 살짝 떠오르며 그림자가 짙어지고, 사진이 조금 확대되게 해줘. 움직임은 0.2초 정도로 부드럽게 해줘."],
 ["typing",8,"타자 효과","Typing Effect","한 글자씩 쳐지듯 나타나는 글","나는 지금 고1 기술 수업 첫 시간 소개 페이지를 만들고 있어.","첫 화면 제목에 **타자 효과**를 넣어서 ‘기술은 문제를 해결하는 힘’이 한 글자씩 쳐지듯 나타나게 해줘. 글자 끝에 깜빡이는 커서를 두고, 다 쓰면 1초 뒤에 지우고 다음 문장을 쓰게 해줘."],
-["confetti",8,"축하 효과","Confetti","성공했을 때 색종이 팡!",PRJ,"학생이 마지막 문제까지 다 맞히면 화면 위에서 색종이가 터지며 흩날리는 **축하 효과**(컨페티)를 3초 동안 보여줘. 가운데에는 ‘도면 마스터 달성!’ 글자를 크게 띄워줘."],
-["counter",8,"숫자 카운터","Number Counter","숫자가 빠르게 올라가며 등장","나는 지금 학급 에너지 절약 캠페인 페이지를 만들고 있어.","화면에 들어오면 ‘이번 달 아낀 전기’ 숫자가 0부터 목표값까지 빠르게 올라가는 **숫자 카운터**를 보여줘. 끝에 가까워질수록 천천히 멈추게 하고, 천 단위에 쉼표를 넣어줘."],
+["confetti",8,"컨페티 효과","Confetti","성공했을 때 색종이 팡!",PRJ,"학생이 마지막 문제까지 다 맞히면 화면 위에서 색종이가 터지며 흩날리는 **컨페티 효과**를 3초 동안 보여줘. 가운데에는 ‘도면 마스터 달성!’ 글자를 크게 띄워줘."],
+["counter",8,"카운트업 숫자","Count-up Number","숫자가 빠르게 올라가며 등장","나는 지금 학급 에너지 절약 캠페인 페이지를 만들고 있어.","화면에 들어오면 ‘이번 달 아낀 전기’ 숫자가 0부터 목표값까지 빠르게 올라가는 **카운트업 숫자**를 보여줘. 끝에 가까워질수록 천천히 멈추게 하고, 천 단위에 쉼표를 넣어줘."],
 ["bar",9,"막대 차트","Bar Chart","막대 길이로 크기 비교","나는 지금 에너지 발전소 시뮬레이터를 만들고 있어.","발전 방식별(화력, 원자력, 태양광, 풍력, 수력) 발전량을 세로 **막대 차트**로 보여줘. 화면에 나타날 때 막대가 아래에서 위로 자라나게 하고, 막대 위에 숫자를 써줘. 신재생 에너지는 초록 계열로 색을 구분해줘."],
 ["line",9,"꺾은선 그래프","Line Chart","시간에 따른 변화를 선으로",SM,"하루 동안의 온실 온도와 습도 변화를 **꺾은선 그래프**로 보여줘. 선이 왼쪽에서 오른쪽으로 그려지며 나타나게 하고, 점에 마우스를 올리면 그 시각의 값을 보여줘. 작물에 알맞은 범위는 옅은 띠로 칠해줘."],
 ["donut",9,"도넛 차트","Donut Chart","전체 중 차지하는 비율","나는 지금 물류 시스템 수업 데이터 분석 페이지를 만들고 있어.","배송 수단별 비율(트럭, 철도, 선박, 항공)을 **도넛 차트**로 보여줘. 가운데 빈 곳에는 총 물량을 크게 쓰고, 조각에 마우스를 올리면 그 조각이 살짝 튀어나오며 비율을 보여주게 해줘. 옆에 색 범례도 달아줘."],
 ["gauge",9,"게이지","Gauge","계기판 바늘로 현재 값",ENG,"엔진 회전수(RPM)를 자동차 계기판 같은 반원 **게이지**로 보여줘. 가속 버튼을 누르고 있으면 바늘이 올라가고 떼면 내려가게 하고, 빨간 구간에 들어가면 경고등을 깜빡여줘."],
 ["rank",9,"순위표","Leaderboard","점수대로 줄 세운 순위",GB,"모둠 점수를 실시간 **순위표**로 보여줘. 1~3위에는 금·은·동 메달 표시를 붙이고, 점수가 바뀌어 순위가 달라지면 줄이 위아래로 부드럽게 자리를 바꾸게 해줘."],
 ["radar",9,"레이더 차트","Radar Chart","여러 능력을 한 도형에","나는 지금 모둠 프로젝트 역량 평가 웹앱을 만들고 있어.","학생 한 명의 역량(창의성, 협업, 문제해결, 제작 기술, 발표력)을 오각형 **레이더 차트**로 보여줘. 자기평가와 동료평가를 서로 다른 색으로 겹쳐 그려서 한눈에 비교할 수 있게 해줘."],
-["textarea",0,"텍스트영역","Textarea","여러 줄 긴 글을 쓰는 칸","나는 지금 수업 소감 제출 웹앱을 만들고 있어.","오늘 수업 소감을 여러 줄로 쓰는 **텍스트영역**을 만들어줘. 글을 쓰는 만큼 칸 높이가 자동으로 늘어나고, 오른쪽 아래에 ‘23 / 200자’처럼 글자 수를 보여줘. 200자를 넘으면 숫자를 빨간색으로 바꿔줘."],
+["textarea",0,"여러 줄 입력칸","Textarea","여러 줄 긴 글을 쓰는 칸","나는 지금 수업 소감 제출 웹앱을 만들고 있어.","오늘 수업 소감을 여러 줄로 쓰는 **여러 줄 입력칸**을 만들어줘. 글을 쓰는 만큼 칸 높이가 자동으로 늘어나고, 오른쪽 아래에 ‘23 / 200자’처럼 글자 수를 보여줘. 200자를 넘으면 숫자를 빨간색으로 바꿔줘."],
 ["datepicker",0,"날짜 선택","Date Picker","달력에서 날짜 고르기","나는 지금 기술실 실습 예약 웹앱을 만들고 있어.","예약 날짜를 고르는 **날짜 선택** 달력을 만들어줘. 칸을 누르면 달력이 펼쳐지고, 주말과 지난 날짜는 흐리게 해서 고를 수 없게 해줘. 고른 날짜는 ‘12월 3일 (목)’처럼 칸에 보여줘."],
 ["taginput",0,"태그 입력","Tag Input","적고 엔터 치면 알약으로 쌓임","나는 지금 메이커 동아리 부원 소개 웹앱을 만들고 있어.","관심 분야를 적고 엔터를 누르면 알약 모양으로 쌓이는 **태그 입력** 칸을 만들어줘. 태그마다 오른쪽에 x를 달아 지울 수 있게 하고, 같은 태그는 두 번 들어가지 않게, 최대 5개까지만 넣게 해줘."],
 ["colorpick",0,"색 선택","Color Picker","색 견본 중 하나 고르기","나는 지금 모둠 활동 대시보드를 만들고 있어.","모둠마다 대표 색을 고르는 **색 선택** 칸을 만들어줘. 동그란 색 견본 6개를 늘어놓고, 고른 색에는 바깥 테두리 고리를 그려줘. 고른 색은 바로 모둠 이름표 색에 반영되게 해줘."],
@@ -723,7 +780,7 @@ const E=[
 ["viewswitch",1,"보기 전환","View Switcher","목록형과 바둑판형 바꾸기","나는 지금 학생 작품 전시 웹페이지를 만들고 있어.","작품 목록 오른쪽 위에 목록형과 바둑판형을 오가는 **보기 전환** 버튼을 아이콘 두 개로 만들어줘. 누르면 같은 작품들이 부드럽게 자리를 옮기며 배치가 바뀌고, 마지막으로 고른 보기는 다음에 들어와도 유지되게 해줘."],
 ["like",2,"좋아요 버튼","Like Button","누르면 하트가 톡 채워짐","나는 지금 학생 작품 전시 웹페이지를 만들고 있어.","작품 카드마다 하트 모양 **좋아요 버튼**을 달아줘. 누르면 하트가 톡 커졌다 작아지며 빨갛게 채워지고 작은 조각이 퍼지게 하고, 옆 숫자가 1 올라가게 해줘. 한 번 더 누르면 취소되게 해줘."],
 ["btngroup",2,"버튼 그룹","Button Group","붙어 있는 단추 묶음","나는 지금 학급 신문 만들기 웹앱을 만들고 있어.","글 정렬을 고르는 왼쪽·가운데·오른쪽 단추를 하나로 붙인 **버튼 그룹**으로 만들어줘. 고른 단추만 색이 채워지고, 누르는 대로 아래 글의 정렬이 바로 바뀌게 해줘."],
-["sticky",2,"하단 고정 버튼","Sticky Button","스크롤해도 아래에 붙은 큰 단추","나는 지금 방과후 메이커 교실 신청 페이지를 만들고 있어.","휴대폰에서 아래로 스크롤해도 화면 맨 아래에 ‘신청하기’ 버튼이 붙어 있는 **하단 고정 버튼**을 만들어줘. 버튼은 화면 폭을 꽉 채우고, 신청 마감이 지나면 회색으로 바뀌며 눌리지 않게 해줘."],
+["sticky",2,"고정 CTA 버튼","Sticky CTA","스크롤해도 아래에 붙은 큰 단추","나는 지금 방과후 메이커 교실 신청 페이지를 만들고 있어.","휴대폰에서 아래로 스크롤해도 화면 맨 아래에 ‘신청하기’ 버튼이 붙어 있는 **고정 CTA 버튼**을 만들어줘. 버튼은 화면 폭을 꽉 채우고, 신청 마감이 지나면 회색으로 바뀌며 눌리지 않게 해줘."],
 ["totop",2,"맨 위로 버튼","Back to Top","내려가면 나타나는 위로 가기","나는 지금 단원별 수업자료 모음 웹페이지를 만들고 있어.","페이지를 한 화면 이상 내리면 오른쪽 아래에 둥근 ↑ **맨 위로** 버튼이 나타나게 해줘. 누르면 부드럽게 맨 위로 올라가고, 맨 위에서는 버튼이 사라지게 해줘."],
 ["footer",3,"푸터","Footer","화면 맨 아래 정보 영역","나는 지금 기술 수업 자료실 웹사이트를 만들고 있어.","페이지 맨 아래에 **푸터**를 만들어서 왼쪽에는 만든 사람 이름과 한 줄 소개, 가운데에는 자주 쓰는 링크, 오른쪽에는 문의 메일을 넣어줘. 배경은 본문보다 한 단계 어둡게 해줘."],
 ["split",3,"분할 화면","Split View","왼쪽 목록, 오른쪽 내용","나는 지금 기술 용어 사전 웹페이지를 만들고 있어.","PC에서는 왼쪽에 용어 목록, 오른쪽에 고른 용어의 설명이 나오는 **분할 화면**으로 만들어줘. 왼쪽 목록은 따로 스크롤되게 하고, 휴대폰에서는 목록 → 설명 순서로 화면이 넘어가게 해줘."],
@@ -739,8 +796,8 @@ const E=[
 ["lightbox",5,"라이트박스","Lightbox","사진을 눌러 크게 펼쳐 보기","나는 지금 학생 작품 전시 웹페이지를 만들고 있어.","작품 사진을 누르면 화면을 어둡게 덮고 사진을 크게 펼쳐 보는 **라이트박스**를 만들어줘. 양옆 화살표로 다음·이전 사진으로 넘기고, 아래에는 작품 이름을 보여줘."],
 ["empty",6,"빈 상태","Empty State","내용이 없을 때 보여 주는 화면","나는 지금 수행평가 결과물 제출 웹앱을 만들고 있어.","아직 제출한 결과물이 없을 때 빈 화면 대신 **빈 상태** 화면을 보여줘. 가운데에 상자 그림, ‘아직 올린 결과물이 없어요’ 한 줄 안내, ‘첫 결과물 올리기’ 버튼을 놓아줘."],
 ["success",6,"성공 표시","Success Check","다 됐을 때 그려지는 체크","나는 지금 수행평가 결과물 제출 웹앱을 만들고 있어.","제출이 끝나면 동그라미가 그려지고 그 안에 체크가 그려지는 **성공 표시** 애니메이션을 보여줘. 아래에 ‘제출 완료!’와 제출한 날짜·시각도 써줘."],
-["validation",6,"입력 오류","Validation","잘못 넣으면 빨간 테두리와 이유","나는 지금 학부모 상담 신청 웹앱을 만들고 있어.","연락처 칸에 **입력 오류** 표시를 넣어줘. 형식이 틀리면 칸 테두리를 빨갛게 바꾸고 아래에 ‘숫자만 11자리로 적어 주세요’를 한 줄로 알려주고, 맞게 고치면 초록 체크로 바꿔줘."],
-["statuspill",6,"상태 알약","Status Pill","검토 중·승인됨 같은 상태 이름표","나는 지금 동아리 활동 계획서 승인 웹앱을 만들고 있어.","신청마다 ‘제출 전 / 검토 중 / 승인됨 / 반려’ 상태를 색이 다른 **상태 알약**으로 보여줘. 회색·노랑·초록·빨강으로 구분하고, 알약 안에 작은 점을 넣어 한눈에 보이게 해줘."],
+["validation",6,"오류 안내","Validation","잘못 넣으면 빨간 테두리와 이유","나는 지금 학부모 상담 신청 웹앱을 만들고 있어.","연락처 칸에 **오류 안내**를 넣어줘. 형식이 틀리면 칸 테두리를 빨갛게 바꾸고 아래에 ‘숫자만 11자리로 적어 주세요’를 한 줄로 알려주고, 맞게 고치면 초록 체크로 바꿔줘."],
+["statuspill",6,"상태 라벨","Status Label","검토 중·승인됨 같은 상태 이름표","나는 지금 동아리 활동 계획서 승인 웹앱을 만들고 있어.","신청마다 ‘제출 전 / 검토 중 / 승인됨 / 반려’ 상태를 색이 다른 **상태 라벨**로 보여줘. 회색·노랑·초록·빨강으로 구분하고, 라벨 안에 작은 점을 넣어 한눈에 보이게 해줘."],
 ["statcard",7,"통계 카드","Stat Card","큰 숫자 + 늘고 준 정도","나는 지금 교사용 수업 관리 대시보드를 만들고 있어.","맨 위에 제출률·출석률·평균 점수를 큰 숫자 **통계 카드** 3장으로 보여줘. 숫자 아래에 지난주보다 늘면 초록 ▲, 줄면 빨강 ▼로 변화량을 써주고, 카드 아래쪽에 작은 추세선도 그려줘."],
 ["chat",7,"채팅 말풍선","Chat Bubble","주고받는 대화를 말풍선으로","나는 지금 기술 수업용 AI 튜터 웹앱을 만들고 있어.","학생 질문은 오른쪽 색 말풍선, AI 답은 왼쪽 흰 말풍선으로 주고받는 **채팅 말풍선** 화면을 만들어줘. 답을 만드는 동안 점 세 개가 통통 튀는 표시를 보여주고, 새 말풍선이 나오면 아래로 자동 스크롤해줘."],
 ["calendar",7,"달력 보기","Calendar View","한 달을 칸으로, 일정은 색 점","나는 지금 기술실 실습 예약 웹앱을 만들고 있어.","한 달을 칸으로 나눈 **달력 보기**를 만들고, 예약이 있는 날은 학급별 색 점을 찍어줘. 날짜를 누르면 그날 예약 목록이 아래에 펼쳐지게 해줘."],
@@ -750,9 +807,19 @@ const E=[
 ["parallax",8,"패럴랙스","Parallax","겹마다 다른 속도로 움직임","나는 지금 건설 기술 단원 소개 웹페이지를 만들고 있어.","첫 화면 배경을 하늘·산·건물 세 겹으로 나눠 스크롤할 때 서로 다른 속도로 움직이는 **패럴랙스** 효과를 넣어줘. 가까운 건물은 빠르게, 먼 하늘은 천천히 움직이게 해줘."],
 ["swipe",8,"스와이프","Swipe","밀어서 숨은 단추 꺼내기","나는 지금 학생용 실습 도우미 모바일 웹앱을 만들고 있어.","휴대폰에서 실습 기록 줄을 왼쪽으로 밀면 빨간 ‘삭제’ 단추가 드러나는 **스와이프** 동작을 만들어줘. 조금만 밀면 원래대로 돌아오고, 끝까지 밀면 바로 지워지게 해줘."],
 ["ring",9,"원형 진행","Progress Ring","고리가 차오르는 퍼센트","나는 지금 메이커 프로젝트 모둠 관리판을 만들고 있어.","모둠별 진행률을 **원형 진행** 그래프로 보여줘. 고리가 0%부터 목표값까지 차오르며 그려지고, 가운데에 퍼센트 숫자를 크게 써줘. 100%가 되면 고리 색을 초록으로 바꿔줘."],
-["heatmap",9,"잔디 그래프","Heatmap","날마다 한 양을 색 진하기로","나는 지금 학생 자기주도 학습 기록 웹앱을 만들고 있어.","날마다 공부한 양을 칸 색의 진하기로 보여주는 **잔디 그래프**를 만들어줘. 한 칸이 하루, 한 줄이 한 주가 되게 하고, 칸에 마우스를 올리면 날짜와 기록 개수를 보여줘."],
+["heatmap",9,"히트맵","Heatmap","날마다 한 양을 색 진하기로","나는 지금 학생 자기주도 학습 기록 웹앱을 만들고 있어.","날마다 공부한 양을 칸 색의 진하기로 보여주는 **히트맵**을 만들어줘. 한 칸이 하루, 한 줄이 한 주가 되게 하고, 칸에 마우스를 올리면 날짜와 기록 개수를 보여줘."],
 ["sparkline",9,"스파크라인","Sparkline","줄 안에 쏙 들어가는 작은 선","나는 지금 스마트팜 온실 여러 동을 관리하는 대시보드를 만들고 있어.","온실마다 한 줄씩 이름, 지난 24시간 온도 변화를 그린 작은 **스파크라인**, 지금 온도를 나란히 보여줘. 축과 눈금은 빼고 선만 간단히 그려줘."],
-["scatter",9,"산점도","Scatter Plot","두 값의 관계를 점으로","나는 지금 수업 데이터 분석 페이지를 만들고 있어.","학생마다 ‘연습 시간’과 ‘실습 점수’를 점으로 찍은 **산점도**를 만들어줘. 점에 마우스를 올리면 학번을 보여주고, 전체 경향을 보여주는 추세선을 옅게 그어줘."]
+["scatter",9,"산점도","Scatter Plot","두 값의 관계를 점으로","나는 지금 수업 데이터 분석 페이지를 만들고 있어.","학생마다 ‘연습 시간’과 ‘실습 점수’를 점으로 찍은 **산점도**를 만들어줘. 점에 마우스를 올리면 학번을 보여주고, 전체 경향을 보여주는 추세선을 옅게 그어줘."],
+["spotlight",10,"스포트라이트","Spotlight","커서를 따라 비추는 빛","나는 지금 메이커 동아리 작품 소개 웹페이지를 만들고 있어.","어두운 배경에 작품 카드를 바둑판으로 놓고, 마우스를 따라 움직이는 **스포트라이트** 효과를 넣어줘. 커서 근처 카드의 테두리와 표면이 은은하게 밝아지고, 멀어질수록 원래 어두운 색으로 돌아오게 해줘."],
+["blur",10,"배경 흐림","Backdrop Blur","뒤가 뿌옇게 비치는 유리 패널","나는 지금 학급 대시보드를 만들고 있어.","알록달록한 배경 위에 반투명 유리 같은 패널을 띄우고, 패널 뒤 배경이 뿌옇게 보이는 **배경 흐림**(글래스모피즘) 효과를 넣어줘. 패널에는 얇은 흰 테두리와 옅은 그림자를 주고, 글자는 또렷하게 읽히게 해줘."],
+["glow",10,"글로우","Glow","빛이 번지며 숨 쉬는 단추","나는 지금 기술 실험 시뮬레이터를 만들고 있어.","‘실험 시작’ 버튼 주변에 빛이 번지는 **글로우** 효과를 넣어줘. 2초마다 빛이 은은하게 커졌다 작아지며 숨 쉬듯 반짝이고, 마우스를 올리면 빛이 더 밝아지게 해줘."],
+["animgrad",10,"움직이는 그라데이션","Animated Gradient","색이 천천히 섞이며 흐르는 배경","나는 지금 기술 동아리 박람회 홍보 페이지를 만들고 있어.","첫 화면 배경에 여러 색이 천천히 섞이며 흐르는 **움직이는 그라데이션**을 넣어줘. 색은 파랑·분홍·노랑·초록으로 하고, 한 바퀴 도는 데 6초쯤 걸리게 부드럽게 해줘. 위에 올린 흰 글자가 잘 읽히게 해줘."],
+["gradborder",10,"그라데이션 테두리","Gradient Border","테두리를 따라 도는 빛줄기","나는 지금 학생 작품 전시 웹페이지를 만들고 있어.","추천 작품 카드 테두리를 따라 빛줄기가 빙글빙글 도는 **그라데이션 테두리** 효과를 넣어줘. 카드 안쪽은 흰색 그대로 두고, 테두리 두께는 2~3px로 얇게, 한 바퀴에 3초쯤 걸리게 해줘."],
+["shimmer",10,"빛 스침","Shimmer","단추 위를 스치는 빛줄기","나는 지금 방과후 메이커 교실 신청 페이지를 만들고 있어.","‘수강 신청하기’ 버튼 위로 빛줄기가 비스듬히 스치고 지나가는 **빛 스침**(시머) 효과를 넣어줘. 2~3초마다 한 번씩 왼쪽에서 오른쪽으로 지나가게 하고, 버튼 글자는 가리지 않게 해줘."],
+["elevation",10,"그림자 단계","Elevation","얼마나 떠 있는지 그림자로","나는 지금 수업 자료 웹사이트의 디자인 규칙을 정리하고 있어.","카드와 버튼에 쓸 **그림자 단계**를 0~3단계로 정해줘. 0은 테두리만, 1은 살짝 뜬 느낌, 2는 카드, 3은 팝업처럼 크게 뜬 느낌으로 하고, 마우스를 올리면 한 단계 위 그림자로 바뀌게 해줘."],
+["marquee",10,"전광판 글","Marquee","옆으로 끝없이 흘러가는 공지","나는 지금 학급 알림 웹페이지를 만들고 있어.","화면 위쪽에 공지 문장이 오른쪽에서 왼쪽으로 끊임없이 흘러가는 **전광판 글**(마퀴)을 넣어줘. 왼쪽에 ‘공지’ 꼬리표를 붙이고, 양 끝은 흐리게 사라지게, 마우스를 올리면 잠깐 멈추게 해줘."],
+["blob",10,"모핑 도형","Morphing Blob","말랑하게 모양이 바뀌는 도형","나는 지금 기술 수업 첫 시간 소개 페이지를 만들고 있어.","제목 뒤 배경에 말랑말랑하게 모양이 바뀌는 **모핑 도형**(블롭)을 넣어줘. 둥근 도형이 천천히 찌그러졌다 펴지며 돌고, 색은 그라데이션으로, 글자를 가리지 않게 살짝 투명하게 해줘."],
+["gradtext",10,"글자 그라데이션","Gradient Text","글자 속을 흐르는 색","나는 지금 기술 동아리 소개 웹페이지를 만들고 있어.","큰 제목 ‘만들면서 배운다’ 글자 안에 색이 흐르는 **글자 그라데이션** 효과를 넣어줘. 파랑에서 분홍, 노랑으로 이어지는 색이 글자 속을 천천히 지나가게 하고, 작은 화면에서도 글자가 또렷하게 해줘."]
 ];
 
 const CUR='<svg class="cur" viewBox="0 0 16 20"><path d="M1.5 1.5v15l4-3.8 2.8 5.8 2.3-1.1-2.8-5.6h5.5z" fill="#111" stroke="#fff" stroke-width="1.3" stroke-linejoin="round"/></svg>';
@@ -769,8 +836,8 @@ const stack=(rows,gap)=>`<div class="c" style="gap:${gap||8}px">${rows}</div>`;
 const D={
 input:{h:'<div class="c"><div class="fld"><span class="lb">이름</span><div class="box"><span class="phd">예: 김기술</span><span class="tt"></span><i class="caret"></i></div></div></div>',
  js:e=>typer($(e,".tt"),["김기술","이발명","박공학"],on=>$(e,".box").classList.toggle("on",on))},
-dropdown:{h:'<div class="dd"><div class="ddb"><span class="v m">모둠 선택</span><i>▾</i></div><div class="ddl"><div>1모둠</div><div>2모둠</div><div>3모둠</div><div>4모둠</div></div></div>',
- js:e=>{const dd=$(e,".dd"),v=$(e,".v"),it=$$(e,".ddl div");return cyc(4,1100,i=>{dd.classList.toggle("open",i==1||i==2);it[2].classList.toggle("h",i==2);v.textContent=i==3?"3모둠":"모둠 선택";v.classList.toggle("m",i!=3)})}},
+dropdown:{h:'<div class="dd"><div class="ddb"><span class="v m">단원 선택</span><i>▾</i></div><div class="ddl"><div>제조</div><div>건설</div><div>수송</div><div>정보통신</div></div></div>',
+ js:e=>{const dd=$(e,".dd"),v=$(e,".v"),it=$$(e,".ddl div");return cyc(4,1100,i=>{dd.classList.toggle("open",i==1||i==2);it[2].classList.toggle("h",i==2);v.textContent=i==3?"수송":"단원 선택";v.classList.toggle("m",i!=3)})}},
 check:{h:'<div class="c" style="align-items:flex-start;padding-left:58px;gap:8px">'+["보안경 착용","장갑 착용","긴 머리 묶기"].map(t=>`<div class="ck"><i class="bx">${CHK}</i>${t}</div>`).join("")+'<span class="bt p sm dis">실습 시작</span></div>',
  js:e=>{const r=$$(e,".ck"),b=$(e,".bt");return cyc(5,750,i=>{r.forEach((x,k)=>x.classList.toggle("on",k<Math.min(i,3)));b.classList.toggle("dis",i<3)})}},
 radio:{h:'<div class="c" style="gap:3px"><div class="rq">어떤 방식으로 출력했을까?</div>'+["FDM","SLA","SLS"].map(t=>`<div class="rr"><i></i>${t}</div>`).join("")+'</div>',
@@ -966,12 +1033,27 @@ sparkline:{h:stack([["1동","M1 14L10 12L20 13L30 9L40 10L50 6L60 8L70 5L80 7L90
 scatter:{h:(()=>{const P=[[18,92],[26,84],[32,88],[40,74],[46,70],[52,76],[58,62],[64,58],[70,64],[76,50],[84,46],[90,40],[100,44],[108,34],[116,30],[124,36],[132,24],[140,22]];return`<svg class="svgc" viewBox="0 0 240 130"><path d="M40 108H222M40 10V108" stroke="#cfd4dc" fill="none"/><text x="222" y="122" font-size="9" fill="#889" text-anchor="end">연습 시간 →</text><text x="36" y="16" font-size="9" fill="#889" text-anchor="end">점수</text><path class="lnd" pathLength="100" d="M50 98L210 22" stroke="#94a3b8" stroke-width="2" fill="none"/>${P.map((p,k)=>`<circle class="scp" cx="${40+p[0]*1.25}" cy="${p[1]+6}" r="4.5" style="fill:var(--a);animation-delay:${(k*.06).toFixed(2)}s" fill-opacity=".8"/>`).join("")}</svg>`})()}
 });
 
+Object.assign(D,{
+spotlight:{h:'<div class="spw"><div class="spg">'+"<i></i>".repeat(6)+'</div></div>'+CUR.replace('class="cur"','class="cur nt spc2"'),
+ js:e=>{const w=$(e,".spw"),u=$(e,".spc2");return tick(ms=>{const a=ms/1100,x=92+70*Math.cos(a),y=48+34*Math.sin(a*1.4);w.style.setProperty("--x",x+"px");w.style.setProperty("--y",y+"px");u.style.left=28+x+"px";u.style.top=17+y+"px"})}},
+blur:{h:'<div class="fr gls" style="left:20px;top:9px;width:200px;height:112px"><i class="gb1"></i><i class="gb2"></i><i class="gb3"></i><div class="gpn"><b>오늘의 실습</b><small>3D 프린터 · 2모둠</small></div></div>'},
+glow:{h:'<div class="c"><span class="gw2">실험 시작</span></div>'},
+animgrad:{h:'<div class="fr agr"><b>기술 동아리 박람회</b><small>12월 18일 · 강당</small></div>'},
+gradborder:{h:'<div class="gbd"><i></i><div class="gbi"><b>오늘의 추천 작품</b><small>로봇 팔 · 3모둠</small></div></div>'},
+shimmer:{h:'<div class="c"><span class="shm2">수강 신청하기</span></div>'},
+elevation:{h:'<div class="c" style="gap:12px"><div class="elv">'+[0,1,2,3].map(k=>`<i>${k}</i>`).join("")+'</div><small class="elt">그림자 0 → 3단계</small></div>',
+ js:e=>{const v=$$(e,".elv i");return cyc(4,900,i=>v.forEach((x,k)=>x.classList.toggle("on",k==i)))}},
+marquee:{h:'<div class="fr" style="left:20px;top:40px;width:200px;height:50px"><div class="mqh">공지</div><div class="mqw"><span class="mqt">오늘 5교시 기술실 · 보안경 꼭 챙기기 · 금요일 작품 발표회 · 오늘 5교시 기술실 · 보안경 꼭 챙기기 · 금요일 작품 발표회 · </span></div></div>'},
+blob:{h:'<div class="c"><i class="blb"></i><b class="blt">기술 첫 시간</b></div>'},
+gradtext:{h:'<div class="c" style="gap:4px"><b class="gtx">만들면서 배운다</b><small style="color:#778">기술 동아리</small></div>'}
+});
+
 const tabsEl=document.getElementById("tabs"),grid=document.getElementById("grid"),gd=document.getElementById("gd"),ctxEl=document.getElementById("ctx"),qEl=document.getElementById("q"),pill=document.getElementById("pill"),trayEl=document.getElementById("tray"),tnEl=document.getElementById("tn"),toastEl=document.getElementById("toast");
 const ld=(k,d)=>{try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(_){return d}},sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}};
 let cur=Math.min(Math.max(ld("uic_tab",0)|0,0),G.length-1),clean=[],dir=1,tray=(ld("uic_tray",[])||[]).filter(i=>E[i]);
 ctxEl.value=ld("uic_ctx","")||"";
-const GO=[3,4,7,9,0,1,2,5,6,8],GD=["먼저 화면을 어떤 구역으로 나눌지 정해요.","구역과 화면 사이를 어떻게 오갈지 정해요.","구역 안에 내용을 어떻게 늘어놓을지 정해요.","숫자 내용은 한눈에 읽히는 그래프로 바꿔요.","글자나 파일을 넣는 칸을 붙여요.","켜고 끄거나 값을 고르는 요소를 붙여요.","누르면 일이 일어나는 단추를 붙여요.","필요할 때만 화면 위에 겹쳐 뜨는 창을 정해요.","지금 무슨 일이 일어나는지 알려 줘요.","마지막으로 움직임과 입체 효과로 다듬어요."];
-{const g2=GO.map((k,n)=>[G[k][0],G[k][1],GD[n],G[k][3]]);G.length=0;G.push(...g2);E.forEach(e=>e[1]=GO.indexOf(e[1]))}
+const GO=[3,4,7,9,0,1,2,5,6,8,10],GN=[["뼈대 잡기","Layout"],["길 안내","Navigation"],["내용 담기","Content"],["데이터 그리기","Charts"],["입력 받기","Input"],["고르고 바꾸기","Selection"],["누르고 실행","Actions"],["겹쳐 띄우기","Overlays"],["상태 알리기","Feedback"],["움직임 더하기","Motion & 3D"],["빛과 질감","Visual FX"]],GD=["먼저 화면을 어떤 구역으로 나눌지 정해요.","구역과 화면 사이를 어떻게 오갈지 정해요.","구역 안에 내용을 어떻게 늘어놓을지 정해요.","숫자 내용은 한눈에 읽히는 그래프로 바꿔요.","글자나 파일을 넣는 칸을 붙여요.","켜고 끄거나 값을 고르는 요소를 붙여요.","누르면 일이 일어나는 단추를 붙여요.","필요할 때만 화면 위에 겹쳐 뜨는 창을 정해요.","지금 무슨 일이 일어나는지 알려 줘요.","움직임과 입체 효과로 손맛을 더해요.","빛·흐림·그림자로 분위기를 완성해요."];
+{const g2=GO.map((k,n)=>[GN[n][0],GN[n][1],GD[n],G[k][3]]);G.length=0;G.push(...g2);E.forEach(e=>e[1]=GO.indexOf(e[1]))}
 const ORD=E.map((_,i)=>i).sort((a,b)=>E[a][1]-E[b][1]||a-b),NO={};ORD.forEach((i,n)=>NO[i]=n+1);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ctxLine=e=>{const u=ctxEl.value.trim();return u?{t:`나는 지금 ${u}을(를) 만들고 있어. 아래 요청에 나오는 예시 내용은 내 앱에 맞게 바꿔서 적용해줘.`,u:1}:{t:e[5],u:0}};
@@ -984,16 +1066,17 @@ function setFld(){document.getElementById("sf").classList.toggle("has",!!qEl.val
 function movePill(){const q=qEl.value.trim();tabBtns.forEach((b,k)=>{b.classList.toggle("on",!q&&k==cur);b.setAttribute("aria-selected",!q&&k==cur)});
  if(q){pill.style.opacity=0;return}const b=tabBtns[cur];pill.style.opacity=1;pill.style.left=b.offsetLeft+"px";pill.style.width=b.offsetWidth+"px";pill.style.setProperty("--c",G[cur][3]);document.documentElement.style.setProperty("--c",G[cur][3])}
 function fit(){$$(grid,".stage").forEach(st=>{const d=$(st,".dm");if(!d)return;const s=Math.min(st.clientWidth/238,st.clientHeight/130,1.6);d.style.transform=`scale(${Math.max(s,.4)})`})}
+const addLbl=g=>`${g?"담음 ✓":"＋ 담기"}<kbd>F</kbd>`;
 const card=(i,k)=>{const e=E[i],got=tray.includes(i),a=G[e[1]][3];return`<article class="card${got?" got":""}" data-i="${i}" style="--a:${a};--k:${k}" tabindex="0" aria-label="${e[2]} 카드. 누르면 프롬프트">
 <div class="tlt"><div class="in"><div class="f front"><div class="meta"><span class="no">${String(NO[i]).padStart(3,"0")}${qEl.value.trim()?" · "+G[e[1]][0]:""}</span><span class="fh"><i class="got"></i>뒤집기 ↻<button class="ex" type="button" title="크게 보기 (더블클릭 · Enter)" aria-label="크게 보기">⤢</button></span></div>
 <div class="stage"><div class="dm" data-d="${e[0]}"></div></div><div class="nm"><b>${e[2]}</b><small>${e[3]}</small></div><div class="ds">${e[4]}</div></div>
 <div class="f back"><div class="bh"><b>${e[2]}</b><span>↺ 누르면 앞면으로</span></div><div class="pt">${html(e)}</div>
-<div class="ac"><button class="cpy" type="button">프롬프트 복사</button><button class="add" type="button">${got?"담음 ✓":"＋ 담기"}</button></div></div></div></div></article>`};
+<div class="ac"><button class="cpy" type="button">프롬프트 복사<kbd>C</kbd></button><button class="add" type="button">${addLbl(got)}</button></div></div></div></div></article>`};
 function list(){const raw=qEl.value.trim(),q=raw.toLowerCase();
  if(!q)return{items:ORD.filter(i=>E[i][1]==cur),label:`<b>${G[cur][0]}</b>${G[cur][2]}`,srch:0};
  const sc=i=>{const e=E[i],has=t=>t.toLowerCase().includes(q);return has(e[2]+" "+e[3])?3:has(e[4]+" "+G[e[1]][0]+" "+G[e[1]][1])?2:has(e[6].replace(/\*\*/g,"")+" "+e[5])?1:0};
  const m=ORD.map(i=>[i,sc(i)]).filter(a=>a[1]).sort((a,b)=>b[1]-a[1]||NO[a[0]]-NO[b[0]]).map(a=>a[0]);
- return{items:m,label:`<b>‘${esc(raw)}’ 전체 100장에서 찾기</b>${m.length?`${m.length}장 · 이름이 맞는 카드부터 보여요`:"맞는 카드가 없어요"}`,srch:1}}
+ return{items:m,label:`<b>‘${esc(raw)}’ 전체 ${E.length}장에서 찾기</b>${m.length?`${m.length}장 · 이름이 맞는 카드부터 보여요`:"맞는 카드가 없어요"}`,srch:1}}
 let RH=0,curList=[];
 function render(){clean.forEach(f=>{try{f&&f()}catch(_){}});clean=[];const{items,label,srch}=list();curList=items;gd.innerHTML=label;
  if(!RH&&srch)RH=Math.max((grid.clientHeight-20)/2,220);grid.style.setProperty("--rh",RH+"px");
@@ -1011,7 +1094,7 @@ tabsEl.addEventListener("click",ev=>{const b=ev.target.closest("button");if(b)go
 grid.addEventListener("click",async ev=>{const c=ev.target.closest(".card");if(!c)return;const i=+c.dataset.i;
  if(ev.target.closest(".ex")){openBig(i,c);return}
  if(ev.target.closest(".cpy")){const ok=await copy(plain(E[i]));toast(ok?`‘${E[i][2]}’ 프롬프트를 복사했어요`:"복사가 막혔어요. 글을 드래그해서 복사해 주세요");return}
- if(ev.target.closest(".add")){const k=tray.indexOf(i);if(k<0)tray.push(i);else tray.splice(k,1);const got=k<0;c.classList.toggle("got",got);$(c,".add").textContent=got?"담음 ✓":"＋ 담기";updTray(true);toast(got?`담았어요 · 지금 ${tray.length}개`:"담기에서 뺐어요");return}
+ if(ev.target.closest(".add")){const k=tray.indexOf(i);if(k<0)tray.push(i);else tray.splice(k,1);const got=k<0;c.classList.toggle("got",got);$(c,".add").innerHTML=addLbl(got);updTray(true);toast(got?`담았어요 · 지금 ${tray.length}개`:"담기에서 뺐어요");return}
  c.classList.toggle("fl")});
 let hovC=null;const TL=new WeakMap();const rmo=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const leave=c=>{if(!c)return;c.classList.remove("hov");const o=TL.get(c);if(o)o.h=null};
@@ -1024,7 +1107,7 @@ grid.addEventListener("pointerleave",()=>{leave(hovC);hovC=null});
   o.rx+=(tx-o.rx)*.1;o.ry+=(ty-o.ry)*.1;o.z+=(tz-o.z)*.12;$(c,".tlt").style.transform=`translateZ(${o.z.toFixed(1)}px) rotateX(${o.rx.toFixed(2)}deg) rotateY(${o.ry.toFixed(2)}deg)`});
  requestAnimationFrame(tiltLoop)})(0);
 document.getElementById("tgo").onclick=async()=>{if(!tray.length){toast("카드 뒷면의 ＋ 담기로 여러 장을 모아 보세요");return}const ok=await copy(combined());toast(ok?`${tray.length}개 요소를 한 프롬프트로 복사했어요`:"복사가 막혔어요")};
-document.getElementById("tclr").onclick=()=>{tray=[];$$(grid,".card.got").forEach(c=>{c.classList.remove("got");$(c,".add").textContent="＋ 담기"});updTray();toast("담은 프롬프트를 비웠어요")};
+document.getElementById("tclr").onclick=()=>{tray=[];$$(grid,".card.got").forEach(c=>{c.classList.remove("got");$(c,".add").innerHTML=addLbl(false)});updTray();toast("담은 프롬프트를 비웠어요")};
 const updCtx=()=>{$$(grid,".card").forEach(c=>{$(c,".pt").innerHTML=html(E[+c.dataset.i])});sv("uic_ctx",ctxEl.value);setFld()};
 ctxEl.addEventListener("input",updCtx);
 document.getElementById("cx").onclick=ev=>{ev.preventDefault();ctxEl.value="";updCtx();ctxEl.focus()};
@@ -1042,7 +1125,8 @@ document.addEventListener("keydown",ev=>{if(OV.on){ovKey(ev);return}const t=ev.t
  if(k=="Escape"){cs.forEach(c=>c.classList.remove("fl"));return}
  if(/^[0-9]$/.test(k)){go((+k+9)%10);focusTab(cur);return}
  const arrow=k.startsWith("Arrow"),act=k==" "||k=="Enter";
- if(!arrow&&!act&&k.toLowerCase()!="c")return;
+ const isC=k.toLowerCase()=="c"||ev.code=="KeyC",isF=k.toLowerCase()=="f"||ev.code=="KeyF";
+ if(!arrow&&!act&&!isC&&!isF)return;
  if(tabI>=0){
   if(k=="ArrowRight"||k=="ArrowLeft"){ev.preventDefault();const d=k=="ArrowRight"?1:-1;go(tabI+d,d);focusTab(cur)}
   else if(k=="ArrowDown"){ev.preventDefault();if(tabI!=cur)go(tabI);const n=cols(),c=$$(grid,".card")[Math.min(Math.round(tabI/(G.length-1)*(n-1)),n-1)];focusCard(c||$(grid,".card"))}
@@ -1051,7 +1135,8 @@ document.addEventListener("keydown",ev=>{if(OV.on){ovKey(ev);return}const t=ev.t
  if(card&&t==card){const i=cs.indexOf(card),n=cols();
   if(k=="Enter"){ev.preventDefault();openBig(i,card);return}
   if(act){ev.preventDefault();card.classList.toggle("fl");return}
-  if(k.toLowerCase()=="c"){ev.preventDefault();copy(plain(E[+card.dataset.i])).then(ok=>toast(ok?`‘${E[+card.dataset.i][2]}’ 프롬프트를 복사했어요`:"복사가 막혔어요"));return}
+  if(isF){ev.preventDefault();toggleTray(+card.dataset.i);return}
+  if(isC){ev.preventDefault();copy(plain(E[+card.dataset.i])).then(ok=>toast(ok?`‘${E[+card.dataset.i][2]}’ 프롬프트를 복사했어요`:"복사가 막혔어요"));return}
   ev.preventDefault();
   if(k=="ArrowRight")focusCard(cs[Math.min(i+1,cs.length-1)]);
   else if(k=="ArrowLeft")focusCard(cs[Math.max(i-1,0)]);
@@ -1082,7 +1167,7 @@ function closeOv(){if(!OV.on)return;const kind=OV.kind;OV.on=0;OV.kind="";
  if(dlg.animate){const a=dlg.animate([{opacity:1,transform:"none"},{opacity:0,transform:"translateY(16px) scale(.96)"}],{duration:200,easing:"ease-in"});a.onfinish=fin}else fin();
  if(kind=="big")clearHash();if(lastFocus&&document.contains(lastFocus))lastFocus.focus({preventScroll:true})}
 ovl.addEventListener("click",ev=>{if(ev.target===ovl||ev.target.closest(".xx"))closeOv()});
-function toggleTray(i){const k=tray.indexOf(i);if(k<0)tray.push(i);else tray.splice(k,1);const got=k<0,c=grid.querySelector(`.card[data-i="${i}"]`);if(c){c.classList.toggle("got",got);$(c,".add").textContent=got?"담음 ✓":"＋ 담기"}updTray(true);toast(got?`담았어요 · 지금 ${tray.length}개`:"담기에서 뺐어요");return got}
+function toggleTray(i){const k=tray.indexOf(i);if(k<0)tray.push(i);else tray.splice(k,1);const got=k<0,c=grid.querySelector(`.card[data-i="${i}"]`);if(c){c.classList.toggle("got",got);$(c,".add").innerHTML=addLbl(got)}updTray(true);toast(got?`담았어요 · 지금 ${tray.length}개`:"담기에서 뺐어요");return got}
 /* 크게 보기 */
 const HID=i=>"ui-"+E[i][0];
 function setHash(i){try{history.replaceState(null,"","#"+HID(i))}catch(_){try{location.hash=HID(i)}catch(_){}}}
@@ -1091,7 +1176,7 @@ function bigHTML(i){const e=E[i],n=curList.indexOf(i),tot=curList.length,got=tra
  return`<div class="bg-l"><div class="stage bst"><div class="dm" data-d="${e[0]}"></div></div></div>
 <div class="bg-r"><div class="bmeta"><span class="no">${String(NO[i]).padStart(3,"0")}</span><span class="gch">${G[e[1]][0]}</span></div>
 <h2>${e[2]} <small>${e[3]}</small></h2><p class="bds">${e[4]}</p><div class="bpt">${html(e)}</div>
-<div class="bac"><button class="bcp" type="button">프롬프트 복사<kbd>C</kbd></button><button class="badd" type="button">${got?"담음 ✓":"＋ 담기"}</button><button class="blk" type="button">링크 복사</button></div>
+<div class="bac"><button class="bcp" type="button">프롬프트 복사<kbd>C</kbd></button><button class="badd" type="button">${addLbl(got)}</button><button class="blk" type="button">링크 복사</button></div>
 <div class="bnav"><button class="bpv" type="button"${n<=0?" disabled":""}>‹ 이전</button><span>${n+1} / ${tot} · ← → 로 넘기기</span><button class="bnx" type="button"${n>=tot-1?" disabled":""}>다음 ›</button></div></div>`}
 function openBig(i,from){if(curList.indexOf(i)<0)curList=[i];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);openOv("big",bigHTML(i),from,"bigv");setHash(i)}
 function stepBig(d){const n=curList.indexOf(OV.i)+d;if(n<0||n>=curList.length)return;const i=curList[n];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);setDlg(bigHTML(i),"bigv");setHash(i);
@@ -1106,7 +1191,7 @@ function helpHTML(){return`<h2 class="dh">왜 ‘이름’으로 말해야 할�
 <ul><li>색·그림자·둥근 모서리만 바뀌어요</li><li>원리·실습·퀴즈가 한 화면에 길게 이어져요</li><li>원하던 ‘나눠 보기’는 AI가 짐작하지 못해요</li></ul></div>
 <div class="bac0 af"><span class="tag">After</span><div class="say">“원리·실습·퀴즈를 <b>탭</b> 3개로 나누고 <b>밑줄이 따라오게</b> 해줘”</div><div class="stage bas"><div class="dm" data-d="tabs"></div></div>
 <ul><li>‘탭’ 한 단어로 화면 구조가 정해져요</li><li>‘밑줄이 따라오게’로 움직임까지 정확히 전해져요</li><li>다시 고쳐 달라고 할 일이 줄어요</li></ul></div></div>
-<div class="howto"><b>이렇게 써요</b><span><kbd>클릭</kbd> <kbd>Space</kbd> 뒤집어서 프롬프트 보기</span><span><kbd>더블클릭</kbd> <kbd>Enter</kbd> 크게 보기</span><span><kbd>＋ 담기</kbd> 모아서 한 번에 복사</span><span><kbd>← ↑ ↓ →</kbd> 이동</span><span><kbd>C</kbd> 복사</span><span><kbd>/</kbd> 찾기</span><span>휴대폰·태블릿은 옆으로 밀어서 탭 넘기기</span></div>`}
+<div class="howto"><b>이렇게 써요</b><span><kbd>클릭</kbd> <kbd>Space</kbd> 뒤집어서 프롬프트 보기</span><span><kbd>더블클릭</kbd> <kbd>Enter</kbd> 크게 보기</span><span><kbd>＋ 담기</kbd> 모아서 한 번에 복사</span><span><kbd>← ↑ ↓ →</kbd> 이동</span><span><kbd>C</kbd> 복사</span><span><kbd>F</kbd> 담기</span><span><kbd>/</kbd> 찾기</span><span>휴대폰·태블릿은 옆으로 밀어서 탭 넘기기</span></div>`}
 /* 담은 프롬프트 */
 function trayHTML(){return`<h2 class="dh">담은 프롬프트 조립하기</h2><p class="dsub">끌거나 ↑↓로 순서를 바꾸고, 필요 없는 건 빼고 한 번에 복사해요. 맨 윗줄은 위쪽 ‘나는 지금 …’ 칸을 따라가요.</p>
 <div class="tpw"><ol class="tpl">${tray.length?tray.map((i,n)=>`<li draggable="true" data-n="${n}" style="--a:${G[E[i][1]][3]}"><span class="dhd">⋮⋮</span><b>${E[i][2]}</b><small>${G[E[i][1]][0]}</small><span class="tbx"><button class="mvu" type="button" aria-label="위로"${n==0?" disabled":""}>↑</button><button class="mvd" type="button" aria-label="아래로"${n==tray.length-1?" disabled":""}>↓</button><button class="mvx" type="button" aria-label="빼기">✕</button></span></li>`).join(""):'<li class="emp0">아직 담은 카드가 없어요.<br>카드 뒷면이나 크게 보기에서 ＋ 담기를 눌러 보세요.</li>'}</ol>
@@ -1115,14 +1200,14 @@ const refreshTray=()=>{if(OV.kind=="tray"){const sc=$(dlg,".tpl")?.scrollTop||0;
 const moveTray=(a,b)=>{if(b<0||b>=tray.length||a==b)return;const[x]=tray.splice(a,1);tray.splice(b,0,x);updTray();refreshTray()};
 /* QR */
 function qrURL(){return ld("uic_url","")||location.href.split("#")[0]}
-function qrHTML(){const u=qrURL();return`<p class="qcap">휴대폰·태블릿 카메라로 찍으면 바로 열려요</p><h2 class="qtt">UI 이름 카드 100</h2><div class="qrb" id="qrb"></div><p class="qurl" id="qurl">${esc(u)}</p><div class="qedit" hidden><input id="qri" type="text" value="${esc(u)}" spellcheck="false" autocomplete="off" aria-label="QR에 담을 주소"></div><div class="qac"><button class="qcp" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>링크 복사</button><button class="qed" type="button">주소 바꾸기</button></div>`}
+function qrHTML(){const u=qrURL();return`<p class="qcap">휴대폰·태블릿 카메라로 찍으면 바로 열려요</p><h2 class="qtt">UI 이름 카드 ${E.length}</h2><div class="qrb" id="qrb"></div><p class="qurl" id="qurl">${esc(u)}</p><div class="qedit" hidden><input id="qri" type="text" value="${esc(u)}" spellcheck="false" autocomplete="off" aria-label="QR에 담을 주소"></div><div class="qac"><button class="qcp" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>링크 복사</button><button class="qed" type="button">주소 바꾸기</button></div>`}
 function drawQR(){const b=$(dlg,"#qrb"),u=($(dlg,"#qri")||{}).value||"";const qu=$(dlg,"#qurl");if(qu)qu.textContent=u;if(!b)return;if(!window.qrcode){b.innerHTML='<p class="qrn">QR 도구를 불러오지 못했어요.<br>인터넷 연결을 확인해 주세요.</p>';return}
  try{const q=qrcode(0,"M");q.addData(u.trim());q.make();b.innerHTML=q.createSvgTag({cellSize:8,margin:2,scalable:true})}catch(_){b.innerHTML='<p class="qrn">주소가 너무 길어요.</p>'}}
 /* 대화창 안 동작 */
 dlg.addEventListener("click",async ev=>{const b=ev.target.closest("button");if(!b||b.classList.contains("xx"))return;const c=b.classList;
  if(OV.kind=="big"){const i=OV.i;
   if(c.contains("bcp")){const ok=await copy(plain(E[i]));toast(ok?`‘${E[i][2]}’ 프롬프트를 복사했어요`:"복사가 막혔어요")}
-  else if(c.contains("badd")){b.textContent=toggleTray(i)?"담음 ✓":"＋ 담기"}
+  else if(c.contains("badd")){b.innerHTML=addLbl(toggleTray(i))}
   else if(c.contains("blk")){const ok=await copy(location.href.split("#")[0]+"#"+HID(i));toast(ok?"이 카드로 바로 열리는 링크를 복사했어요":"복사가 막혔어요")}
   else if(c.contains("bpv"))stepBig(-1);else if(c.contains("bnx"))stepBig(1)}
  else if(OV.kind=="qr"){const inp=$(dlg,"#qri");
@@ -1139,7 +1224,7 @@ dlg.addEventListener("drop",ev=>{const li=ev.target.closest&&ev.target.closest("
 dlg.addEventListener("dragend",()=>{dragN=-1;$$(dlg,".tpl li").forEach(x=>x.classList.remove("drg","ovr"))});
 dlg.addEventListener("input",ev=>{if(ev.target.id=="qri"){sv("uic_url",ev.target.value);drawQR()}});
 function ovKey(ev){const k=ev.key;if(k=="Escape"){ev.preventDefault();closeOv();return}if(ev.target.tagName=="INPUT")return;
- if(OV.kind=="big"){if(k=="ArrowRight"){ev.preventDefault();stepBig(1)}else if(k=="ArrowLeft"){ev.preventDefault();stepBig(-1)}else if(k.toLowerCase()=="c"&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();$(dlg,".bcp").click()}else if(k=="Enter"&&!ev.target.closest("button")){ev.preventDefault();closeOv()}}}
+ if(OV.kind=="big"){if(k=="ArrowRight"){ev.preventDefault();stepBig(1)}else if(k=="ArrowLeft"){ev.preventDefault();stepBig(-1)}else if((k.toLowerCase()=="c"||ev.code=="KeyC")&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();$(dlg,".bcp").click()}else if((k.toLowerCase()=="f"||ev.code=="KeyF")&&!ev.metaKey&&!ev.ctrlKey){ev.preventDefault();$(dlg,".badd").click()}else if(k=="Enter"&&!ev.target.closest("button")){ev.preventDefault();closeOv()}}}
 document.getElementById("bhelp").onclick=()=>openOv("help",helpHTML(),null,"");
 document.getElementById("bqr").onclick=()=>{openOv("qr",qrHTML(),null,"qr");drawQR()};
 document.getElementById("tgo").onclick=()=>openOv("tray",trayHTML(),trayEl,"");
