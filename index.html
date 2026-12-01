@@ -6,22 +6,22 @@
 <title>UI 카드 도감</title>
 <meta name="description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
 <meta name="theme-color" content="#2563eb">
-<link rel="canonical" href="https://kotaeyeol.github.io/ui-cards100/">
+<link rel="canonical" href="https://kotaeyeol.github.io/ui-card-dogam/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='14' width='26' height='36' rx='6' fill='%237c3aed' transform='rotate(-14 21 32)'/%3E%3Crect x='19' y='12' width='26' height='36' rx='6' fill='%23db2777' transform='rotate(-2 32 30)'/%3E%3Crect x='30' y='12' width='26' height='36' rx='6' fill='%232563eb' transform='rotate(10 43 30)'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="공학하는 기술쌤">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:url" content="https://kotaeyeol.github.io/ui-cards100/">
+<meta property="og:url" content="https://kotaeyeol.github.io/ui-card-dogam/">
 <meta property="og:title" content="UI 카드 도감 · 이름으로 말하면 AI가 알아들어요">
 <meta property="og:description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
-<meta property="og:image" content="https://kotaeyeol.github.io/ui-cards100/og.jpg">
+<meta property="og:image" content="https://kotaeyeol.github.io/ui-card-dogam/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="UI 카드 도감 — 화면 요소 110장, 움직이는 데모와 바로 쓰는 프롬프트">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="UI 카드 도감">
 <meta name="twitter:description" content="화면 요소 110가지를 움직이는 데모로 보고, 카드를 뒤집어 AI에 바로 붙여 넣는 프롬프트를 복사하세요. 바이브코딩 연수 자료 · 공학하는 기술쌤">
-<meta name="twitter:image" content="https://kotaeyeol.github.io/ui-cards100/og.jpg">
+<meta name="twitter:image" content="https://kotaeyeol.github.io/ui-card-dogam/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
 <style>
@@ -1313,7 +1313,7 @@ function trayHTML(){return`<h2 class="dh">담은 프롬프트 조립하기</h2><
 const refreshTray=()=>{if(OV.kind=="tray"){const sc=$(dlg,".tpl")?.scrollTop||0;setDlg(trayHTML());const l=$(dlg,".tpl");if(l)l.scrollTop=sc}};
 const moveTray=(a,b)=>{if(b<0||b>=tray.length||a==b)return;const[x]=tray.splice(a,1);tray.splice(b,0,x);updTray();refreshTray()};
 /* QR */
-const SITE="https://kotaeyeol.github.io/ui-cards100/";
+const SITE="https://kotaeyeol.github.io/ui-card-dogam/";
 function qrURL(){return ld("uic_url2","")||SITE}
 function qrHTML(){const u=qrURL();return`<p class="qcap">휴대폰·태블릿 카메라로 찍으면 바로 열려요</p><h2 class="qtt">UI 카드 도감</h2><div class="qrb" id="qrb"></div><p class="qurl" id="qurl">${esc(u)}</p><div class="qedit" hidden><input id="qri" type="text" value="${esc(u)}" spellcheck="false" autocomplete="off" aria-label="QR에 담을 주소"></div><div class="qac"><button class="qcp" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>링크 복사</button><button class="qed" type="button">주소 바꾸기</button></div>`}
 function drawQR(){const b=$(dlg,"#qrb"),u=($(dlg,"#qri")||{}).value||"";const qu=$(dlg,"#qurl");if(qu)qu.textContent=u;if(!b)return;if(!window.qrcode){b.innerHTML='<p class="qrn">QR 도구를 불러오지 못했어요.<br>인터넷 연결을 확인해 주세요.</p>';return}
