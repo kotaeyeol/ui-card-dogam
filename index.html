@@ -1247,7 +1247,7 @@ document.addEventListener("keydown",ev=>{if(OV.on){ovKey(ev);return}const t=ev.t
   else if(act){ev.preventDefault();if(tabI!=cur)go(tabI)}
   return}
  if(card&&t==card){const i=cs.indexOf(card),n=cols();
-  if(k=="Enter"){ev.preventDefault();openBig(i,card);return}
+  if(k=="Enter"){ev.preventDefault();openBig(+card.dataset.i,card);return}
   if(act){ev.preventDefault();card.classList.toggle("fl");return}
   if(isF){ev.preventDefault();toggleTray(+card.dataset.i);return}
   if(isC){ev.preventDefault();copy(plain(E[+card.dataset.i])).then(ok=>toast(ok?`‘${E[+card.dataset.i][2]}’ 프롬프트를 복사했어요`:"복사가 막혔어요"));return}
@@ -1294,7 +1294,7 @@ function bigHTML(i){const e=E[i],n=curList.indexOf(i),tot=curList.length,got=tra
 <div class="bnav"><button class="bpv" type="button"${n<=0?" disabled":""}>‹ 이전</button><span>${n+1} / ${tot} · ← → 로 넘기기</span><button class="bnx" type="button"${n>=tot-1?" disabled":""}>다음 ›</button></div></div>`}
 function openBig(i,from){if(curList.indexOf(i)<0)curList=[i];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);openOv("big",bigHTML(i),from,"bigv");setHash(i)}
 function stepBig(d){const n=curList.indexOf(OV.i)+d;if(n<0||n>=curList.length)return;const i=curList[n];OV.i=i;dlg.style.setProperty("--a",G[E[i][1]][3]);setDlg(bigHTML(i),"bigv");setHash(i);
- const c=grid.querySelector(`.card[data-i="${i}"]`);if(c)lastFocus=c;
+ const c=grid.querySelector(`.card[data-i="${i}"]`);if(c)lastFocus=c;const xb=$(dlg,".xx");xb&&xb.focus({preventScroll:true});
  dlg.animate&&dlg.animate([{opacity:.3,transform:`translateX(${d*50}px) rotateY(${-d*14}deg)`},{opacity:1,transform:"none"}],{duration:420,easing:"cubic-bezier(.2,.85,.25,1)"})}
 function fromHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h.startsWith("ui-"))return;const i=E.findIndex(e=>"ui-"+e[0]==h);if(i<0)return;if(OV.on&&OV.kind=="big"&&OV.i==i)return;
  if(qEl.value){qEl.value="";setFld()}if(E[i][1]!=cur){cur=E[i][1];render()}const c=grid.querySelector(`.card[data-i="${i}"]`);setTimeout(()=>openBig(i,c),c?450:0)}
