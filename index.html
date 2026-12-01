@@ -91,11 +91,10 @@ main.bwd .card{animation-name:dealb}
 .meta .fh{display:flex;gap:5px;align-items:center}
 .meta .got{width:8px;height:8px;border-radius:50%;background:var(--a);display:none}
 .card.got .meta .got{display:block}
-.gotb{display:none;align-items:center;gap:3px;padding:2px 8px;border-radius:7px;background:#161a26;color:#fff;font-weight:800;font-size:11px;white-space:nowrap}
+.gotb{display:none;width:20px;height:20px;border-radius:50%;background:#16a34a;color:#fff;font-weight:900;font-size:12px;align-items:center;justify-content:center;box-shadow:0 2px 6px #16a34a66}
 .card.got .gotb,.bvCard.got .gotb{display:inline-flex;animation:gotp .4s cubic-bezier(.3,1.6,.5,1)}
 .card.got .ft{display:none}
 @keyframes gotp{0%{transform:scale(.4);opacity:0}100%{transform:none;opacity:1}}
-.card.got .front{box-shadow:0 0 0 2.5px #161a26,0 14px 30px -14px #1b2a5a55}
 .stage{flex:1;position:relative;border-radius:12px;overflow:hidden;min-height:50px;background:radial-gradient(#dfe3ea 1px,transparent 1.2px) 0 0/14px 14px,linear-gradient(180deg,#f9fafc,#eef1f6);box-shadow:inset 0 0 0 1px #e8ebf1}
 .nm{display:flex;align-items:baseline;gap:6px;margin-top:8px;white-space:nowrap;overflow:hidden}
 .nm b{font-size:15.5px;letter-spacing:-.2px}.nm small{font-size:11px;color:var(--mut);overflow:hidden;text-overflow:ellipsis}
@@ -600,7 +599,7 @@ kbd{font:600 12px/1 "IBM Plex Sans KR",system-ui;background:#f1f3f8;border:1px s
 .bvCard:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 35%,#ffffff70 50%,transparent 65%);background-size:250% 100%;animation:bvs 8s ease-in-out infinite;mix-blend-mode:soft-light}
 @keyframes bvs{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
 .bvCard .meta{font-size:13px;height:24px;margin-bottom:10px}.bvCard .meta .no{font-size:13px;padding:3px 10px}
-.bvCard .gch2{font-weight:700;color:var(--a)}.bvCard.got{box-shadow:0 0 0 3px #161a26,0 50px 90px -34px #0f172a99}.bvCard.got .gch2{display:none}
+.bvCard .gch2{font-weight:700;color:var(--a)}.bvCard .gotb{width:26px;height:26px;font-size:15px;margin-left:auto;margin-right:10px}.bvCard .meta{align-items:center}
 .bvCard .bst{flex:1;min-height:0;border-radius:18px}
 .bvN{display:flex;align-items:baseline;gap:8px;margin-top:16px}.bvN b{font-size:30px;letter-spacing:-.6px;line-height:1.1}.bvN small{font-size:14px;color:var(--mut)}
 .bvD{margin:6px 0 2px;font-size:16px;color:var(--mut)}
@@ -1236,7 +1235,7 @@ function movePill(){const q=qEl.value.trim();tabBtns.forEach((b,k)=>{b.classList
 function fit(){$$(grid,".stage").forEach(st=>{const d=$(st,".dm");if(!d)return;const s=Math.min(st.clientWidth/238,st.clientHeight/130,1.6);d.style.transform=`scale(${Math.max(s,.4)})`})}
 const addLbl=g=>`${g?"담음 ✓":"＋ 담기"}<kbd>F</kbd>`;
 const card=(i,k)=>{const e=E[i],got=tray.includes(i),a=G[e[1]][3];return`<article class="card${got?" got":""}" data-i="${i}" style="--a:${a};--k:${k}" tabindex="0" aria-label="${e[2]} 카드. 누르면 프롬프트">
-<div class="tlt"><div class="in"><div class="f front"><div class="meta"><span class="no">${String(NO[i]).padStart(3,"0")}${qEl.value.trim()?" · "+G[e[1]][0]:""}</span><span class="fh"><span class="gotb">✓ 담음</span><span class="ft">뒤집기 ↻</span><button class="ex" type="button" title="크게 보기 (더블클릭 · Enter)" aria-label="크게 보기">⤢</button></span></div>
+<div class="tlt"><div class="in"><div class="f front"><div class="meta"><span class="no">${String(NO[i]).padStart(3,"0")}${qEl.value.trim()?" · "+G[e[1]][0]:""}</span><span class="fh"><span class="gotb" title="담은 카드" aria-label="담음">✓</span><span class="ft">뒤집기 ↻</span><button class="ex" type="button" title="크게 보기 (더블클릭 · Enter)" aria-label="크게 보기">⤢</button></span></div>
 <div class="stage"><div class="dm" data-d="${e[0]}"></div></div><div class="nm"><b>${e[2]}</b><small>${e[3]}</small></div><div class="ds">${e[4]}</div></div>
 <div class="f back"><div class="bh"><b>${e[2]}</b><span>↺ 누르면 앞면으로</span></div><div class="pt">${html(e)}</div>
 <div class="ac"><button class="cpy" type="button">프롬프트 복사<kbd>C</kbd></button><button class="add" type="button">${addLbl(got)}</button></div></div></div></div></article>`};
@@ -1341,7 +1340,7 @@ const HID=i=>"ui-"+E[i][0];
 function setHash(i){try{history.replaceState(null,"","#"+HID(i))}catch(_){try{location.hash=HID(i)}catch(_){}}}
 function clearHash(){if(!location.hash)return;try{history.replaceState(null,"",location.pathname+location.search)}catch(_){}}
 function bigHTML(i){const e=E[i],n=curList.indexOf(i),tot=curList.length,got=tray.includes(i),no=String(NO[i]).padStart(3,"0");
- return`<div class="bvL"><div class="bvC"><div class="bvCard${got?" got":""}"><div class="meta"><span class="no">${no}</span><span class="gotb">✓ 담음</span><span class="gch2">${G[e[1]][0]}</span></div><div class="stage bst"><div class="dm" data-d="${e[0]}"></div></div><div class="bvN"><b>${e[2]}</b><small>${e[3]}</small></div><p class="bvD">${e[4]}</p></div></div><button class="badd bvAdd" type="button">${addLbl(got)}</button></div>
+ return`<div class="bvL"><div class="bvC"><div class="bvCard${got?" got":""}"><div class="meta"><span class="no">${no}</span><span class="gotb" title="담은 카드" aria-label="담음">✓</span><span class="gch2">${G[e[1]][0]}</span></div><div class="stage bst"><div class="dm" data-d="${e[0]}"></div></div><div class="bvN"><b>${e[2]}</b><small>${e[3]}</small></div><p class="bvD">${e[4]}</p></div></div><button class="badd bvAdd" type="button">${addLbl(got)}</button></div>
 <div class="bvR"><span class="bchip"><i></i>${G[e[1]][0]} · ${G[e[1]][1]}</span><h2>${e[2]}</h2><span class="ben">${e[3]} · No.${no}</span><p class="bds">${e[4]}</p>
 <div class="blab">AI에 이렇게 말해 보세요</div><div class="bpt">${html(e)}</div>
 <div class="bac"><button class="bcp" type="button">프롬프트 복사<kbd>C</kbd></button><button class="blk" type="button">링크 복사</button></div>
