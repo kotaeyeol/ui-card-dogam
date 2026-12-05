@@ -87,6 +87,7 @@ nav.tabs button.on{color:#fff}nav.tabs button.on i{background:#fff}
 main{padding:0 22px 6px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:14px;min-height:0;perspective:1800px}
 .card{--a:#2563eb;position:relative;min-height:0;animation:deal .75s cubic-bezier(.2,.85,.25,1) backwards;animation-delay:calc(min(var(--k),12)*45ms);transform-origin:50% 100%}
 main.bwd .card{animation-name:dealb}
+.card.off .dm,.card.off .dm *,.card.fl .dm,.card.fl .dm *{animation-play-state:paused!important}
 @keyframes deal{from{opacity:0;transform:translate3d(70px,30px,-120px) rotateY(-40deg) rotateX(-14deg)}}
 @keyframes dealb{from{opacity:0;transform:translate3d(-70px,30px,-120px) rotateY(40deg) rotateX(-14deg)}}
 .tlt{position:absolute;inset:0;transform-style:preserve-3d;cursor:pointer;will-change:transform}
@@ -2524,11 +2525,16 @@ function list(){const raw=qEl.value.trim(),q=raw.toLowerCase();
  const m=ORD.map(i=>[i,sc(i)]).filter(a=>a[1]).sort((a,b)=>b[1]-a[1]||NO[a[0]]-NO[b[0]]).map(a=>a[0]);
  return{items:m,label:`<b>‘${esc(raw)}’ 전체 ${E.length}장에서 찾기</b>${m.length?`${m.length}장 · 이름이 맞는 카드부터 보여요`:"맞는 카드가 없어요"}`,srch:1}}
 let RH=0,curList=[];
-function render(){clean.forEach(f=>{try{f&&f()}catch(_){}});clean=[];const{items,label,srch}=list();curList=items;gd.innerHTML=label;
+const RUN=new Map();
+const io=new IntersectionObserver(es=>es.forEach(en=>{const c=en.target,dm=$(c,".dm");if(!dm)return;const d=D[dm.dataset.d];
+ if(en.isIntersecting){c.classList.remove("off");if(d&&d.js&&!RUN.has(dm))RUN.set(dm,d.js(dm))}
+ else{c.classList.add("off");const f=RUN.get(dm);if(f){try{f()}catch(_){}}RUN.delete(dm)}}),{rootMargin:"60px 0px"});
+function stopAll(){RUN.forEach(f=>{try{f&&f()}catch(_){}});RUN.clear();io.disconnect()}
+function render(){clean.forEach(f=>{try{f&&f()}catch(_){}});clean=[];stopAll();const{items,label,srch}=list();curList=items;gd.innerHTML=label;
  RH=calcRH();grid.style.setProperty("--rh",RH+"px");
  grid.className=(dir<0?"bwd":"")+(srch?" srch":"");grid.scrollTop=0;
  grid.innerHTML=items.length?items.map(card).join(""):'<div class="empty">다른 이름으로 찾아보세요. 예: 버튼, 차트, 메뉴</div>';
- $$(grid,".dm").forEach(dm=>{const d=D[dm.dataset.d];if(!d)return;dm.innerHTML=d.h;if(d.js)clean.push(d.js(dm))});
+ $$(grid,".dm").forEach(dm=>{const d=D[dm.dataset.d];if(!d)return;dm.innerHTML=d.h;const c=dm.closest(".card");c.classList.add("off");io.observe(c)});
  fit();movePill();requestAnimationFrame(upSB);sv("uic_tab",cur)}
 function calcRH(){const cs=getComputedStyle(grid);return Math.max((grid.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom)-parseFloat(cs.rowGap||14))/2,200)}
 const sbar=document.getElementById("sbar"),sth=sbar.firstElementChild;
